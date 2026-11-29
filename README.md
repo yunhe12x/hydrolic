@@ -12,7 +12,7 @@ npm run build
 ```
 
 `dist/` 是独立静态站点，可部署到 Sites、Cloudflare Pages、Vercel 或其他静态主机。
-GitHub Pages 工作流会在仓库启用 Pages（Source: GitHub Actions）后发布。
+仓库已启用 GitHub Pages（Source: GitHub Actions），推送 main 后会自动测试、构建并发布。
 
 ## 交互
 

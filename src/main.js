@@ -8,7 +8,7 @@ const icon=(name,size=18)=>{const p={drop:'M12 3C9 7 5 11 5 15a7 7 0 0 0 14 0c0-
 let state={...defaults},selected='ro',tab='model',paused=false,speed=10,scene,elapsed=0,clock=0;
 const app=$('#app');
 app.innerHTML=`
-<header class="header"><a class="brand" href="/" aria-label="WATER 首页"><span class="brand-symbol">${icon('drop',25)}</span><strong>WATER<span> / </span></strong><span class="brand-sub">净水工程实验室<small>THE WATER ENGINEERING LAB</small></span></a><div class="edition"><span class="live-dot"></span> INTERACTIVE ENGINEERING ATLAS <b>VOL. 001</b></div><button class="text-button" id="about">阅读指南 ${icon('external',14)}</button></header>
+<header class="header"><a class="brand" href="${import.meta.env.BASE_URL}" aria-label="WATER 首页"><span class="brand-symbol">${icon('drop',25)}</span><strong>WATER<span> / </span></strong><span class="brand-sub">净水工程实验室<small>THE WATER ENGINEERING LAB</small></span></a><div class="edition"><span class="live-dot"></span> INTERACTIVE ENGINEERING ATLAS <b>VOL. 001</b></div><button class="text-button" id="about">阅读指南 ${icon('external',14)}</button></header>
 <main>
 <section class="intro"><div><div class="eyebrow">从结构，到每一滴水的路径</div><h1>看见净水的<span>内在逻辑。</span></h1><p>一台五级 RO 净水器，一座可以拆开的工程实验室。</p></div><div class="intro-aside"><span>5-STAGE REVERSE OSMOSIS</span><strong>三维拆解 · 水路追踪 · 电气联锁</strong><p>Blender 数字模型 × Three.js 实时交互</p></div></section>
 <nav class="tabs" aria-label="实验室视图">${[['model','box','三维总览','01'],['hydraulic','flow','水路原理','02'],['electric','circuit','电气控制','03'],['research','book','工程笔记','04']].map(([id,ic,n,num])=>`<button data-tab="${id}" class="tab ${id==='model'?'active':''}">${icon(ic)} ${n}<span>${num}</span></button>`).join('')}<span class="tab-note">教学参考模型 <span>／</span> 非特定品牌整机</span></nav>
